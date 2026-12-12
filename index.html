@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Etch Morning · 보고서 열기</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;padding:0 7vw;background:#061731;color:#eff7ff;font:16px/1.5 "Malgun Gothic",system-ui,sans-serif;letter-spacing:-.035em}
+body::before{content:'';position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 70% 49%,#104c93 0,#0a2b59 26%,transparent 56%),linear-gradient(115deg,#061124,#061c39)}
+body::after{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(#60acfb20 1px,transparent 1px),linear-gradient(90deg,#60acfb20 1px,transparent 1px);background-size:max(44px,4vw) max(44px,4vw);mask-image:radial-gradient(closest-side at 71% 50%,#000 0,transparent 100%)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1em;color:#9cb9db;min-height:clamp(64px,10vh,108px);font-size:13px}
+header{border-bottom:1px solid #90caff33}
+header span,footer span{display:flex;align-items:center;gap:8px}
+header span svg{width:16px;height:16px}
+header b{font:700 clamp(22px,2.1vw,36px)/1 Georgia,serif;letter-spacing:-.055em;color:white}
+header b:after{content:'';display:inline-block;background:#ff955c;border-radius:50%;width:.25em;height:.25em;margin-left:.17em}
+footer{border-top:1px solid #90caff33;min-height:74px;font-size:12px;letter-spacing:.12em}
+main{display:grid;grid-template-columns:40% 60%;align-items:center;justify-content:space-between;width:min(100%,1450px);margin:auto}
+section{width:min(420px,100%);margin:auto}
+label{display:block;color:#d5e8ff;margin-bottom:9px;font-size:14px;font-weight:600}
+.eyebrow{color:#86e7ff;text-transform:uppercase;letter-spacing:.16em;font:650 12px/1.4 system-ui;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:'';width:32px;height:2px;background:currentColor}
+h1{font-size:clamp(32px,3.4vw,60px);margin:16px 0 36px;font-weight:700;letter-spacing:-.065em;line-height:1.22}
+input,button{border-radius:10px;width:100%;height:56px;font:inherit;letter-spacing:inherit}
+input{background:#06132dcc;border:1px solid #70b5fa6b;color:white;outline:0;padding:0 17px}
+input:focus{border-color:#8adfff;box-shadow:0 0 0 3px #3ddcff22}
+input::placeholder{color:#92a9c4;font-size:15px}
+button{background:#a0eaff;color:#071d39;border:0;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;margin-top:14px;cursor:pointer}
+button:hover{background:#c5f1ff}button:disabled{opacity:.75;cursor:progress}button:focus-visible{outline:3px solid white;outline-offset:4px}
+p{font-size:14px;color:#ffb982;min-height:1.6em;margin:12px 0 0}
+.art{display:block;width:100%;height:auto;max-height:71vh;overflow:visible}
+.orbit{animation:orbit 32s linear infinite;transform-origin:0 0}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@media(max-width:740px) and (orientation:portrait){
+ body{padding:0 6vw}main{grid-template-columns:100%;justify-items:center}
+ .art{grid-row:1;margin:4px auto -12px;height:clamp(135px,33dvh,340px)}
+ header{min-height:66px}footer{min-height:55px;font-size:10px}.eyebrow{display:none}
+ h1{font-size:32px;margin:12px 0 23px}input,button{height:52px}p{font-size:13px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ header,footer{min-height:44px}main{grid-template-columns:48% 52%}
+ h1{font-size:28px;margin:14px 0 18px}.eyebrow{display:none}input,button{height:44px}
+}
+@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+</style>
+</head>
+<body>
+<header><b>Etch Morning</b><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>잠긴 보고서</span></header>
+<main>
+<section>
+ <div class="eyebrow">Morning edition</div>
+ <h1>아침 브리핑</h1>
+ <form method="post">
+  <label for="code">비밀번호</label>
+  <input id="code" type="password" placeholder="비밀번호를 입력하세요" autocomplete="off" spellcheck="false" required aria-describedby="notice">
+  <button type="submit"><span>보고서 열기</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+  <p id="notice" role="status"></p>
+ </form>
+ <noscript>브라우저에서 JavaScript를 켜 주세요.</noscript>
+</section>
+<svg class="art" viewBox="0 0 760 580" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <defs>
+  <linearGradient id="silicon" x1="0" y1="1" x2=".65" y2="0">
+   <stop stop-color="#164895"/><stop offset=".18" stop-color="#287dbc"/><stop offset=".33" stop-color="#42c0dd"/><stop offset=".49" stop-color="#277bc2"/><stop offset=".68" stop-color="#4166c5"/><stop offset=".82" stop-color="#59b4e2"/><stop offset="1" stop-color="#123e90"/>
+  </linearGradient>
+  <linearGradient id="edge"><stop stop-color="#3484c2"/><stop offset=".18" stop-color="#8fe9ff"/><stop offset=".45" stop-color="#4978bd"/><stop offset=".75" stop-color="#7ed6ff"/><stop offset="1" stop-color="#195095"/></linearGradient>
+  <pattern id="die" patternUnits="userSpaceOnUse" width="28" height="26" patternTransform="rotate(16)">
+   <path d="M0 0h28v26H0z" fill="none" stroke="#092658" stroke-width="2"/>
+   <path d="M2 2h14v16H2zM18 2h8v9h-8zM18 13h8v5h-8zM2 20h24v4H2z" stroke="#96f6ff" stroke-opacity=".68" stroke-width=".8" fill="#082a66" fill-opacity=".48"/>
+   <path d="M5 5v10m4-10v10m4-10v10" stroke="#b5edff" stroke-width="1" opacity=".47"/>
+  </pattern>
+  <radialGradient id="flare"><stop stop-color="#9bf5ff"/><stop offset=".15" stop-color="#49e0ff" stop-opacity=".8"/><stop offset="1" stop-color="#27a8ff" stop-opacity="0"/></radialGradient>
+ </defs>
+ <g transform="translate(388 260) rotate(-11)">
+  <g transform="translate(0 80) scale(1 .62)" stroke="#4b9fdf" fill="none">
+   <circle r="287" stroke-dasharray="4 10" stroke-width="5"/><circle r="300" stroke-opacity=".5"/>
+   <circle r="263" stroke-width="15" stroke-opacity=".25"/><circle r="266" stroke-width="3" stroke="#4ddfff" stroke-dasharray="295 85 65 14"/>
+  </g>
+  <g transform="scale(1 .62)">
+   <g fill="none" stroke="#8bdaff">
+    <circle r="320" stroke-opacity=".56"/><circle r="349" stroke-opacity=".33"/><circle r="304" stroke-dasharray="1.8 9.2" stroke-width="12" stroke-opacity=".6"/>
+    <g class="orbit"><circle r="336" stroke-width="3" stroke="#64edff" stroke-dasharray="384 630 104 2010"/><circle r="336" stroke-width="5" stroke="#ffa675" stroke-dasharray="95 2050" stroke-dashoffset="630"/></g>
+   </g>
+   <circle cy="19" r="277" fill="url(#edge)" stroke="#6fdcff" stroke-width="2"/>
+   <circle r="277" fill="url(#silicon)" stroke="#aeedff" stroke-width="4"/>
+   <circle r="274" fill="url(#die)"/><circle r="276" fill="none" stroke="#70c5ec" stroke-width="3"/>
+   <circle cy="276" r="8" fill="#153e76"/>
+  </g>
+  <circle cx="-196" cy="121" r="52" fill="url(#flare)"/><circle cx="236" cy="-94" r="64" fill="url(#flare)"/>
+ </g>
+</svg>
+</main>
+<footer><span>ETCH MORNING</span><span>DAILY REPORT</span></footer>
+<script>
+(()=>{
+ const form=document.querySelector('form'),input=document.getElementById('code'),button=form.querySelector('button'),message=document.getElementById('notice');
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(button.disabled||!input.value)return;
+  if(!window.crypto?.subtle){message.textContent='HTTPS로 보고서를 열어 주세요.';return}
+  button.disabled=true;
+  button.querySelector('span').textContent='확인 중';
+  message.textContent='';
+  const pass=new TextEncoder().encode(input.value);input.value='';
+  let unpacking=false;
+  try{
+   const response=await fetch('./edition-d93d0c0ea5855772e8.bin',{mode:'same-origin',credentials:'omit',redirect:'error'});
+   if(!response.ok)throw Error();
+   const data=new Uint8Array(await response.arrayBuffer());
+   if(data.length!==3129988)throw Error();
+   const keyBase=await crypto.subtle.importKey('raw',pass,'PBKDF2',false,['deriveKey']);
+   pass.fill(0);
+   const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:data.subarray(0,16),iterations:1000000,hash:'SHA-256'},keyBase,{name:'AES-GCM',length:256},false,['decrypt']);
+   unpacking=true;
+   const report=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.subarray(16,28)},key,data.subarray(28));
+   const html=new TextDecoder().decode(report);
+   document.open();document.write(html);document.close();
+  }catch{
+   pass.fill(0);
+   message.textContent=unpacking?'비밀번호를 다시 확인해 주세요.':'파일을 불러오지 못했습니다. 새로고침 후 다시 열어 주세요.';
+   button.disabled=false;
+   button.querySelector('span').textContent='보고서 열기';
+   input.focus();
+  }
+ });
+})();
+</script>
+</body>
+</html>
